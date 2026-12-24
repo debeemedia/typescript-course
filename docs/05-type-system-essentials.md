@@ -1055,7 +1055,8 @@ function sumNumbers(...numbers: number[], str: string) {
 Also, no trailing comma after the rest parameters, which isn't really an issue in regular parameter lists:
 
 ```ts
-function sumNumbers(str: string, ...numbers: number[]) {
+/* prettier-ignore */
+function sumNumbers(str: string, ...numbers: number[],) {
   return numbers;
 }
 // Error: A rest parameter or binding pattern may not have a trailing comma.
